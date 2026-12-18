@@ -15,6 +15,12 @@ describe('plugin', () => {
         this.config = {
           get: jest.fn().mockReturnValue({})
         }
+        this.hook = {
+          before: jest.fn(),
+          after: jest.fn(),
+          error: jest.fn(),
+          wrap: jest.fn()
+        }
       }
 
       auth () {
